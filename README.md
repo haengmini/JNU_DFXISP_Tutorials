@@ -4,6 +4,16 @@ DFX(Dynamic Function eXchange, 동적 부분 재구성) 기반 AI-ISP 연구를 
 
 이 저장소의 구성은 AMD의 [Vitis-Tutorials](https://github.com/Xilinx/Vitis-Tutorials)와 [Vivado-Design-Tutorials](https://github.com/Xilinx/Vivado-Design-Tutorials)의 틀(주제별 폴더, 튜토리얼마다 `README.md`와 `reference_files/`)을 참고했습니다. 내용과 그림은 직접 작성한 것입니다.
 
+## 장별 튜토리얼
+
+| 장 | 내용 | 문서 및 실습 |
+|---|---|---|
+| 1 | Vitis HLS로 Normal ISP 생성 | [JNU_DFXISP_ISP](https://github.com/haengmini/JNU_DFXISP_ISP) |
+| 2A · 2B | DFX 전환 제어 회로와 부분 재구성 통합 | [JNU_DFXISP_DFX](https://github.com/haengmini/JNU_DFXISP_DFX) |
+| 3 · 4 | Vitis AI 양자화·컴파일, Vivado DPU 통합 및 XSA 생성 | [JNU_DFXISP_AI](https://github.com/haengmini/JNU_DFXISP_AI) |
+| 5 | 통합 XSA로 PetaLinux 이미지 빌드·패키징 | [JNU_DFXISP_Petalinux](https://github.com/haengmini/JNU_DFXISP_Petalinux) |
+| 6 | End-to-End 설계와 보드 실험 | [통합 설계 실습](Design_Tutorials/01-DFXISP_End_to_End/README.md) |
+
 ## 어디서부터 시작하나요
 
 | 하고 싶은 것 | 시작할 곳 |
