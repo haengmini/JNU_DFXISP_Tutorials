@@ -1,0 +1,16 @@
+[submodule "JNU_DFXISP_ISP"]
+	path = JNU_DFXISP_ISP
+	url = https://github.com/haengmini/JNU_DFXISP_ISP.git
+	branch = main
+[submodule "JNU_DFXISP_DFX"]
+	path = JNU_DFXISP_DFX
+	url = https://github.com/haengmini/JNU_DFXISP_DFX.git
+	branch = main
+[submodule "JNU_DFXISP_AI"]
+	path = JNU_DFXISP_AI
+	url = https://github.com/haengmini/JNU_DFXISP_AI.git
+	branch = main
+[submodule "JNU_DFXISP_Petalinux"]
+	path = JNU_DFXISP_Petalinux
+	url = https://github.com/haengmini/JNU_DFXISP_Petalinux.git
+	branch = master
