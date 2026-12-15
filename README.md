@@ -30,8 +30,8 @@ cd JNU_DFXISP_Tutorials
 
 | 폴더 | 출처 | 구성 |
 |---|---|---|
-| [Day](Day/) | PASCALRAW (주간) | 10장 — FPGA/HLS 입력용 12-bit RGGB 바이너리(`*_raw12_1368x912.bin`) + 확인용 `.jpg` |
-| [Night](Night/) | SonyNOD / LOD (야간) | 10장 — FPGA/HLS 입력용 12-bit RGGB 바이너리(`*_raw12_1368x912.bin`) + 확인용 `.jpg` |
+| [Dataset/Day](Dataset/Day/) | PASCALRAW (주간) | 10장 — FPGA/HLS 입력용 12-bit RGGB 바이너리(`*_raw12_1368x912.bin`) + 확인용 `.jpg` |
+| [Dataset/Night](Dataset/Night/) | SonyNOD / LOD (야간) | 10장 — FPGA/HLS 입력용 12-bit RGGB 바이너리(`*_raw12_1368x912.bin`) + 확인용 `.jpg` |
 
 ## 필요한 환경
 
