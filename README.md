@@ -4,25 +4,23 @@ DFX(Dynamic Function eXchange, 동적 부분 재구성) 기반 AI-ISP 연구를 
 
 ## 저장소 받기
 
-`JNU_DFXISP_Tutorials`가 전체 튜토리얼의 시작점입니다. 1~5장 실습 저장소는 이 저장소의 최상위 폴더에 Git 서브모듈로 연결되어 있습니다.
+`JNU_DFXISP_Tutorials`는 전체 튜토리얼의 안내와 테스트 데이터셋(`Dataset/`)을 제공합니다. 각 장(1~5장)의 문서와 실습 코드는 아래의 개별 GitHub 저장소에서 받을 수 있습니다.
 
 ```bash
-git clone --recurse-submodules https://github.com/haengmini/JNU_DFXISP_Tutorials.git
+git clone https://github.com/haengmini/JNU_DFXISP_Tutorials.git
 cd JNU_DFXISP_Tutorials
 ```
 
-이미 이 저장소를 클론했다면 최신 변경을 받은 뒤 `git submodule update --init --recursive`를 실행합니다.
-
 ## 장별 튜토리얼
 
-| 장 | 내용 | 문서 및 실습 |
+| 장 | 내용 | 저장소 |
 |---|---|---|
-| 1 | Vitis HLS로 Normal ISP 생성 | [JNU_DFXISP_ISP](JNU_DFXISP_ISP/) |
-| 2A · 2B | DFX 전환 제어 회로와 부분 재구성 통합 | [JNU_DFXISP_DFX](JNU_DFXISP_DFX/) |
-| 3 · 4 | Vitis AI 양자화·컴파일, Vivado DPU 통합 및 XSA 생성 | [JNU_DFXISP_AI](JNU_DFXISP_AI/) |
-| 5 | 통합 XSA로 PetaLinux 이미지 빌드·패키징 | [JNU_DFXISP_Petalinux](JNU_DFXISP_Petalinux/) |
+| 1 | Vitis HLS로 Normal ISP 생성 | [JNU_DFXISP_ISP](https://github.com/haengmini/JNU_DFXISP_ISP) |
+| 2A · 2B | DFX 전환 제어 회로와 부분 재구성 통합 | [JNU_DFXISP_DFX](https://github.com/haengmini/JNU_DFXISP_DFX) |
+| 3 · 4 | Vitis AI 양자화·컴파일, Vivado DPU 통합 및 XSA 생성 | [JNU_DFXISP_AI](https://github.com/haengmini/JNU_DFXISP_AI) |
+| 5 | 통합 XSA로 PetaLinux 이미지 빌드·패키징 | [JNU_DFXISP_Petalinux](https://github.com/haengmini/JNU_DFXISP_Petalinux) |
 
-1장부터 5장 순서대로 진행하는 것을 권합니다. 각 장의 PDF 교재는 해당 서브모듈 폴더의 `docs/` 아래에 있습니다.
+1장부터 5장 순서대로 진행하는 것을 권합니다. 각 장의 PDF 교재는 해당 저장소의 `docs/` 아래에 있습니다.
 
 ## 테스트 이미지
 
